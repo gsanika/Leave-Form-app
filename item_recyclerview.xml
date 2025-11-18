@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/border"
+    >
+
+    <TextView
+        android:id="@+id/student_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name :"
+        android:textSize="14sp" />
+
+
+
+    <TextView
+        android:id="@+id/contact"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contact :"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/hostel_no"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hostel No :"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/leave_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Leave Date :"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/return_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Return Date :"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/subject"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subject :"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/village"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Village :"
+        android:textSize="14sp" />
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/approve_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Approve" />
+
+        <Button
+            android:id="@+id/reject_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reject" />
+    </LinearLayout>
+</LinearLayout>

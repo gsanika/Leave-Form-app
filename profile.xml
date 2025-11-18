@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Profile">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/profile"
+            android:layout_width="350dp"
+            android:layout_height="178dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="-10dp"
+            android:src="@drawable/img_3" />
+
+        <Button
+            android:id="@+id/si1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/profile"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:text="Upload Image" />
+
+        <Button
+            android:id="@+id/si2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/si1"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:text="Update Data" />
+
+        <TextView
+            android:id="@+id/sname"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:textSize="23dp"
+            android:layout_below="@id/si2"
+            android:layout_marginTop="10dp"
+            android:text="Name :" />
+
+        <TextView
+            android:id="@+id/sdept"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:textSize="23dp"
+            android:layout_below="@id/sname"
+            android:layout_marginTop="10dp"
+            android:text="Department :" />
+
+        <TextView
+            android:id="@+id/sroll_no"
+            android:layout_width="match_parent"
+            android:layout_height="37dp"
+            android:textSize="23dp"
+            android:layout_below="@id/sdept"
+            android:layout_marginTop="10dp"
+            android:text="Roll No :" />
+
+        <TextView
+            android:id="@+id/shostel_no"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:textSize="23dp"
+            android:layout_below="@id/sroll_no"
+            android:layout_marginTop="10dp"
+            android:text="Hostel No :" />
+
+        <TextView
+            android:id="@+id/sroom_no"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:textSize="23dp"
+            android:layout_below="@id/shostel_no"
+            android:layout_marginTop="10dp"
+            android:text="Room No :" />
+
+        <TextView
+            android:id="@+id/svillage"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:textSize="23dp"
+            android:layout_below="@id/sroom_no"
+            android:layout_marginTop="10dp"
+            android:text="Village :" />
+
+        <TextView
+            android:id="@+id/semail"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:textSize="23dp"
+            android:layout_below="@id/svillage"
+            android:layout_marginTop="10dp"
+            android:text="Email :" />
+
+        <TextView
+            android:id="@+id/scontact_no1"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:textSize="23dp"
+            android:layout_below="@id/semail"
+            android:layout_marginTop="10dp"
+            android:text="Contact No1 :" />
+
+        <TextView
+            android:id="@+id/scontact_no2"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:textSize="23dp"
+            android:layout_below="@id/scontact_no1"
+            android:layout_marginTop="10dp"
+            android:text="Contact No2 :" />
+
+    </RelativeLayout>
+</ScrollView>

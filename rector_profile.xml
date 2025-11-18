@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Profile">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/profile"
+            android:layout_width="wrap_content"
+            android:layout_height="178dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="0dp"
+            android:src="@drawable/img_3" />
+
+        <Button
+            android:id="@+id/ri1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/profile"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:text="Upload Image" />
+
+        <Button
+            android:id="@+id/ri2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remove Image"
+            android:layout_below="@id/ri1"
+            android:visibility="gone" />
+
+
+        <TextView
+            android:id="@+id/rname"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:textSize="23dp"
+            android:layout_below="@id/ri2"
+            android:layout_marginTop="100dp"
+            android:text="Name :" />
+
+
+
+        <TextView
+            android:id="@+id/rcontact_no"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:textSize="23dp"
+            android:layout_below="@id/rname"
+            android:layout_marginTop="10dp"
+            android:text="Contact No :" />
+
+
+        <TextView
+            android:id="@+id/rhostel_no"
+            android:layout_width="match_parent"
+            android:textSize="23dp"
+            android:layout_height="40dp"
+            android:layout_below="@id/rcontact_no"
+            android:layout_marginTop="10dp"
+            android:text="Hostel No :" />
+
+
+        <TextView
+            android:id="@+id/rhostel_type"
+            android:layout_width="match_parent"
+            android:textSize="23dp"
+            android:layout_height="40dp"
+            android:layout_below="@id/rhostel_no"
+            android:layout_marginTop="10dp"
+            android:text="Hostel Type :" />
+
+
+    </RelativeLayout>
+</ScrollView>
+

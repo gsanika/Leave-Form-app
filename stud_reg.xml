@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/p"
+    android:columnCount="1"
+    android:alignmentMode="alignMargins"
+    android:layout_gravity="center"
+    android:padding="5dp"
+    tools:context=".Stud_reg">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/m9"
+        android:layout_width="0dp"
+        android:layout_height="570dp"
+        android:layout_marginTop="100dp"
+        android:layout_rowWeight="0"
+        android:layout_columnWeight="1"
+        android:layout_margin="5dp"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="5dp">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:alignmentMode="alignMargins"
+            android:background="@drawable/background_clolor"
+            android:columnCount="1"
+            android:padding="5dp">
+
+            <TextView
+                android:id="@+id/txt1"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/background_clolor"
+                android:padding="5dp"
+                android:text="Student Form"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/sedt1"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/background_clolor"
+                android:hint="Enter Name"
+                android:paddingLeft="10dp" />
+
+            <EditText
+                android:id="@+id/sedt2"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/background_clolor"
+                android:hint="Enter Class and Dept"
+                android:paddingLeft="10dp" />
+
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:columnCount="2">
+
+                <EditText
+                    android:id="@+id/sedt3"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:inputType="number"
+                    android:layout_columnWeight="1"
+                    android:layout_marginEnd="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/background_clolor"
+                    android:hint="Enter Roll No"
+                    android:maxLength="2"
+                    android:paddingLeft="10dp" />
+
+                <EditText
+                    android:id="@+id/sedt4"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_columnWeight="1"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:inputType="number"
+                    android:background="@drawable/background_clolor"
+                    android:hint="Enter Hostel No"
+                    android:paddingLeft="10dp" />
+            </GridLayout>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:columnCount="2">
+
+                <EditText
+                    android:id="@+id/sedt5"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_columnWeight="1"
+                    android:layout_marginEnd="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/background_clolor"
+                    android:hint="Enter Room No"
+
+                    android:maxLength="4"
+                    android:paddingLeft="10dp" />
+
+                <EditText
+                    android:id="@+id/sedt6"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_columnWeight="1"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:inputType="text"
+                    android:background="@drawable/background_clolor"
+                    android:hint="Enter Village"
+                    android:paddingLeft="10dp" />
+            </GridLayout>
+
+            <EditText
+                android:id="@+id/sedt7"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/background_clolor"
+                android:hint="Enter Email"
+                android:paddingLeft="10dp"
+                android:inputType="textWebEmailAddress"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/sedt8"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/background_clolor"
+                android:hint="Enter Mobile No 1"
+                android:inputType="phone"
+                android:paddingLeft="10dp" />
+
+            <EditText
+                android:id="@+id/sedt9"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/background_clolor"
+                android:inputType="phone"
+                android:hint="Enter Mobile No 2"
+                android:paddingLeft="10dp" />
+
+            <Button
+                android:id="@+id/sbtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="@drawable/background_clolor"
+                android:layout_marginTop="10dp"
+                android:text="Submit" />
+
+        </GridLayout>
+    </androidx.cardview.widget.CardView>
+</GridLayout>

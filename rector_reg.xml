@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/p"
+    android:columnCount="1"
+    android:rowCount="1"
+    android:alignmentMode="alignMargins"
+    android:layout_gravity="center"
+    android:padding="30dp">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/m1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="2dp"
+            android:layout_marginTop="70dp"
+            android:layout_marginRight="2dp"
+            android:layout_marginBottom="70dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="10dp">
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:columnCount="1"
+                    android:rowCount="8"
+                    android:padding="16dp"
+                    android:background="@drawable/background_clolor"
+                    android:alignmentMode="alignMargins"
+                    android:layout_gravity="center">
+
+                        <TextView
+                            android:id="@+id/txt1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            android:layout_gravity="center"
+                            android:background="@drawable/background_clolor"
+                            android:padding="14dp"
+                            android:text="Rector Form"
+                            android:textSize="20dp"
+                            android:textStyle="bold" />
+                        <EditText
+                            android:id="@+id/redt1"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="20dp"
+                            android:background="@drawable/background_clolor"
+                            android:hint="Enter Name"
+                            android:paddingLeft="10dp" />
+
+                        <EditText
+                            android:id="@+id/redt2"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:inputType="number"
+                            android:layout_marginTop="20dp"
+                            android:background="@drawable/background_clolor"
+                            android:hint="Enter Hostel No"
+                            android:paddingLeft="10dp" />
+
+                        <EditText
+                            android:id="@+id/redt3"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="20dp"
+                            android:inputType="phone"
+                            android:background="@drawable/background_clolor"
+                            android:hint="Enter Contact No"
+                            android:paddingLeft="10dp" />
+
+                        <TextView
+                            android:id="@+id/rhtype"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            android:text="Select Hostel Type"
+                            android:textSize="16dp"
+                            android:textStyle="bold" />
+
+                        <RadioGroup
+                            android:id="@+id/rg"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:orientation="horizontal">
+
+                                <RadioButton
+                                    android:id="@+id/rb_girls"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Girls"
+                                    android:padding="10dp" />
+
+                                <RadioButton
+                                    android:id="@+id/rb_boys"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Boys"
+                                    android:padding="10dp" />
+
+                        </RadioGroup>
+
+                        <Button
+                            android:id="@+id/rbtn"
+                            android:layout_width="150dp"
+                            android:layout_height="58dp"
+                            android:layout_gravity="center"
+                            android:layout_marginTop="20dp"
+                            android:background="#2FCADE"
+                            android:text="Submit"
+                            tools:ignore="TextContrastCheck" />
+
+                </GridLayout>
+        </androidx.cardview.widget.CardView>
+</GridLayout>

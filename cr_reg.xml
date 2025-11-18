@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/p"
+    android:columnCount="1"
+    android:rowCount="1"
+    android:alignmentMode="alignMargins"
+    android:layout_gravity="center"
+    tools:context=".Chief_reg"
+    android:padding="30dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/m1"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="2dp"
+        android:layout_marginTop="90dp"
+        android:layout_marginRight="2dp"
+        android:layout_marginBottom="80dp"
+        android:layout_columnWeight="1"
+        android:layout_rowWeight="1"
+        android:background="@drawable/background_clolor"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="4dp">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="1"
+            android:background="@drawable/background_clolor"
+            android:rowCount="4"
+            android:padding="16dp"
+            android:alignmentMode="alignMargins"
+            android:layout_gravity="center">
+
+            <TextView
+                android:id="@+id/crregt1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="76dp"
+                android:layout_gravity="center"
+                android:background="@drawable/background_clolor"
+                android:padding="14dp"
+                android:text=" Chief Rector Form"
+                android:textSize="20dp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/crrege1"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/background_clolor"
+                android:hint="Enter Name"
+                android:inputType="text"
+                android:paddingLeft="10dp" />
+
+
+            <EditText
+                android:id="@+id/crrege2"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/background_clolor"
+                android:hint="Enter contact"
+                android:inputType="phone"
+                android:paddingLeft="10dp" />
+
+            <Button
+                android:id="@+id/crrege3"
+                android:layout_width="150dp"
+                android:layout_height="58dp"
+                android:layout_marginTop="30dp"
+                android:layout_gravity="center"
+                android:text="Submit" />
+
+        </GridLayout>
+    </androidx.cardview.widget.CardView>
+</GridLayout>
